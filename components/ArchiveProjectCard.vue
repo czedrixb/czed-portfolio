@@ -22,7 +22,7 @@
 
       <div class="archive-card-footer">
         <p v-if="project.workedWith" class="worked-with">Worked with {{ project.workedWith }}</p>
-        <p v-else class="worked-with">Independent project</p>
+        <p v-else class="worked-with">Personal project</p>
 
         <a
           v-if="project.archiveAction === 'external'"
