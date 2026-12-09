@@ -49,6 +49,13 @@
         <p class="contact-motto">Good ideas belong on the web.</p>
       </article>
     </section>
+    <div class="projects-archive-cta reveal-panel" style="--delay:360ms">
+      <div>
+        <p class="eyebrow">Project archive</p>
+        <p>Explore the complete collection of projects.</p>
+      </div>
+      <NuxtLink to="/projects" class="archive-link">View all projects <span aria-hidden="true">&#8599;</span></NuxtLink>
+    </div>
     <ProjectDetailModal :project="activeProject" :projects="featuredProjects" :project-index="activeIndex" :origin="origin" @close="closeProject" @change-project="changeProject" />
     <ExperienceDetailModal :experience="experience" :open="experienceOpen" :origin="experienceOrigin" @close="closeExperience" />
   </div>
@@ -57,7 +64,7 @@
 import projects from "~/assets/data/projects.json";
 import experience from "~/assets/data/experience.json";
 const { theme, toggleTheme } = useTheme();
-const featuredProjects = projects;
+const featuredProjects = projects.filter(project => project.featured);
 const technologies = [{name:'Vue',symbol:'V'}, {name:'Nuxt',symbol:'△'}, {name:'Laravel',symbol:'L'}, {name:'Next.js',symbol:'N'}];
 const activeIndex = ref(-1), origin = shallowRef(null);
 const experienceOrigin = shallowRef(null);

@@ -1,6 +1,10 @@
 [
   {
     "name": "Sentrix",
+    "featured": true,
+    "categories": ["Web Apps"],
+    "secondaryCategories": ["E-commerce", "Business"],
+    "archiveAction": "modal",
     "subtitle": "Eight branches. One connected storefront and staff console.",
     "image": "/images/sentrix/shop.jpg",
     "status": "Source available",
@@ -26,6 +30,10 @@
   },
   {
     "name": "Forkcast",
+    "featured": true,
+    "categories": ["Web Apps"],
+    "secondaryCategories": ["AI", "Health"],
+    "archiveAction": "modal",
     "subtitle": "Turn a meal photo into an editable food log.",
     "image": "/images/forkcast/scan.jpg",
     "status": "Source available",
@@ -51,6 +59,10 @@
   },
   {
     "name": "Arawan",
+    "featured": true,
+    "categories": ["Web Apps"],
+    "secondaryCategories": ["PWA", "Business"],
+    "archiveAction": "modal",
     "subtitle": "A clear view of loans and daily collections.",
     "image": "/images/arawan/overview.jpg",
     "status": "Source available",
@@ -76,6 +88,10 @@
   },
   {
     "name": "Tindahan",
+    "featured": true,
+    "categories": ["Web Apps"],
+    "secondaryCategories": ["PWA", "Business"],
+    "archiveAction": "modal",
     "subtitle": "Everyday storekeeping, ready for a phone.",
     "image": "/images/tindahan/today.jpg",
     "status": "Source available",
@@ -101,6 +117,10 @@
   },
   {
     "name": "My Notes",
+    "featured": true,
+    "categories": ["Web Apps"],
+    "secondaryCategories": ["Productivity"],
+    "archiveAction": "modal",
     "subtitle": "A private notes board with live search.",
     "image": "/images/my-notes/dashboard.jpg",
     "status": "Source available",
@@ -121,6 +141,84 @@
       { "src": "/images/my-notes/search.jpg", "alt": "My Notes search filtering the board to a matching note", "caption": "Live search narrows the board by note title and body." },
       { "src": "/images/my-notes/editor.jpg", "alt": "My Notes editor with title and content fields", "caption": "The editor checks authorization before loading a note." },
       { "src": "/images/my-notes/login.jpg", "alt": "My Notes sign-in screen", "caption": "Private pages remain behind authenticated access." }
+    ]
+  },
+  {
+    "name": "W Labs",
+    "featured": false,
+    "categories": ["Websites"],
+    "secondaryCategories": ["CMS", "Multilingual"],
+    "archiveAction": "external",
+    "workedWith": "W Labs",
+    "subtitle": "A multilingual company platform with publishing built in.",
+    "image": "/images/wlabs-site.png",
+    "status": "Live website",
+    "description": "A renewed company website with Korean and English content, product and project storytelling, contact workflows, and a CMS-backed insights experience.",
+    "url": "https://wlabs.space/ko",
+    "urlLabel": "Visit live site",
+    "tech": ["Next.js", "TypeScript", "Payload CMS", "Postgres"],
+    "previewTech": ["Next.js", "Payload CMS", "Postgres"]
+  },
+  {
+    "name": "Human Green Plus",
+    "featured": false,
+    "categories": ["Websites"],
+    "secondaryCategories": ["Corporate", "Multilingual"],
+    "archiveAction": "external",
+    "workedWith": "W Labs",
+    "subtitle": "A corporate website for security and facility management.",
+    "image": "/images/human-green-site.jpg",
+    "status": "Live website",
+    "description": "A Korean and English corporate presence covering security, facilities, parking, cleaning, consulting, recruitment, and customer enquiries.",
+    "url": "https://www.humangreen.kr/",
+    "urlLabel": "Visit live site",
+    "tech": ["Nuxt 3", "Vue", "Vuetify", "Vue I18n"],
+    "previewTech": ["Nuxt 3", "Vuetify", "Vue I18n"]
+  },
+  {
+    "name": "Scalp Care Platform",
+    "featured": false,
+    "categories": ["Web Apps", "Mobile"],
+    "secondaryCategories": ["AI", "PWA", "Android"],
+    "archiveAction": "modal",
+    "workedWith": "W Labs",
+    "subtitle": "A cross-platform workflow for tracking scalp condition over time.",
+    "image": "/images/scalp-platform-web.png",
+    "previewImages": [
+      { "src": "/images/scalp-platform-web.png", "alt": "Scalp analysis result with score, confidence, and capture coverage" },
+      { "src": "/images/scalp-platform-mobile.png", "alt": "Android scalp capture map with five guided photo regions" }
+    ],
+    "status": "Web and Android",
+    "description": "A React PWA and native Android client backed by account, capture, questionnaire, analysis, history, reminder, and result-sharing workflows.",
+    "tech": ["React", "TypeScript", "Node.js", "FastAPI", "Kotlin", "Jetpack Compose"],
+    "previewTech": ["React", "FastAPI", "Kotlin"],
+    "features": [
+      "A guided five-region capture map keeps scalp photos consistent across repeat sessions.",
+      "Image-quality checks and an analysis service turn accepted captures into scores, confidence, and coverage results.",
+      "The installable web experience and native Android client share account, capture, questionnaire, and history workflows.",
+      "Reminders and verified result sharing help people follow changes over time without presenting a medical diagnosis."
+    ],
+    "gallery": [
+      {
+        "src": "/images/scalp-platform-web.png",
+        "alt": "Scalp analysis result with score, confidence, and capture coverage",
+        "caption": "The web result brings the condition score, confidence, and completed capture regions together."
+      },
+      {
+        "src": "/images/scalp-platform-mobile.png",
+        "alt": "Android scalp capture map with five guided photo regions",
+        "caption": "The Android capture map guides a consistent five-region photo session."
+      },
+      {
+        "src": "/images/scalp-platform-quality-check.png",
+        "alt": "Scalp photo quality review showing lighting, focus, framing, and distance checks",
+        "caption": "Capture feedback checks lighting, focus, framing, and distance before a photo is accepted."
+      },
+      {
+        "src": "/images/scalp-platform-history.png",
+        "alt": "Scalp condition history with a score trend and previous records",
+        "caption": "The history view makes score changes and previous sessions easy to compare over time."
+      }
     ]
   }
 ]
