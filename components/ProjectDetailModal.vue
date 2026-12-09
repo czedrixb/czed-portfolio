@@ -8,6 +8,7 @@
               <button aria-label="Previous project" @click="go(-1)">←</button><button aria-label="Next project" @click="go(1)">→</button><button aria-label="Close project details" @click="close">× Close</button>
             </div><a v-if="project.url" :href="project.url" target="_blank" rel="noopener" class="lime-button">{{ project.urlLabel }} ↗</a></div>
           </header>
+          <p v-if="project.contribution" class="tray-contribution">Contribution: {{ project.contribution }}</p>
           <ul class="tray-tech"><li v-for="tech in project.tech" :key="tech">{{ tech }}</li></ul>
           <div class="tray-content">
             <div class="gallery">

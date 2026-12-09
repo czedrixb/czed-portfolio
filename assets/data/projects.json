@@ -156,8 +156,8 @@
     "description": "A renewed company website with Korean and English content, product and project storytelling, contact workflows, and a CMS-backed insights experience.",
     "url": "https://wlabs.space/ko",
     "urlLabel": "Visit live site",
-    "tech": ["Next.js", "TypeScript", "Payload CMS", "Postgres"],
-    "previewTech": ["Next.js", "Payload CMS", "Postgres"]
+    "tech": ["Next.js", "React", "TypeScript", "Payload CMS", "PostgreSQL", "S3", "GraphQL"],
+    "previewTech": ["Next.js", "Payload CMS", "PostgreSQL"]
   },
   {
     "name": "Human Green Plus",
@@ -172,8 +172,52 @@
     "description": "A Korean and English corporate presence covering security, facilities, parking, cleaning, consulting, recruitment, and customer enquiries.",
     "url": "https://www.humangreen.kr/",
     "urlLabel": "Visit live site",
-    "tech": ["Nuxt 3", "Vue", "Vuetify", "Vue I18n"],
+    "tech": ["Nuxt 3", "Vue 3", "TypeScript", "Vuetify 3", "Vue I18n", "EmailJS"],
     "previewTech": ["Nuxt 3", "Vuetify", "Vue I18n"]
+  },
+  {
+    "name": "UNDULIX",
+    "featured": false,
+    "categories": ["Websites"],
+    "secondaryCategories": ["Healthcare", "Multilingual", "Corporate"],
+    "archiveAction": "external",
+    "workedWith": "W Labs",
+    "contribution": "Frontend website only",
+    "subtitle": "A bilingual product website for LC-OCT analysis software.",
+    "image": "/images/undulix-site.png",
+    "status": "Live website",
+    "description": "A Korean and English marketing website explaining UNDULIX's LC-OCT analysis workflow, research outputs, partnerships, white paper, and product capabilities. My contribution was limited to the frontend website.",
+    "url": "https://www.wsoft.space",
+    "urlLabel": "Visit live site",
+    "tech": ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Supabase", "PostgreSQL", "Mailgun"],
+    "previewTech": ["Next.js 15", "TypeScript", "Tailwind CSS 4"]
+  },
+  {
+    "name": "YumTrack",
+    "featured": false,
+    "categories": ["Web Apps"],
+    "secondaryCategories": ["AI", "Nutrition", "PWA"],
+    "archiveAction": "modal",
+    "workedWith": "W Labs",
+    "subtitle": "Photograph a meal and turn it into a nutrition record.",
+    "image": "/images/yumtrack/home.png",
+    "status": "Private client work",
+    "description": "A mobile-first food analysis PWA that uses an image to identify a meal, estimate calories and nutrients, save the result, and summarize nutrition patterns over time.",
+    "detail": "YumTrack combines camera and gallery input with AI-assisted food recognition, editable nutrition results, saved analysis history, and date-based statistics in an installable mobile-first web app.",
+    "tech": ["React 18", "TypeScript", "Vite", "Tailwind CSS", "Radix UI", "TanStack Query", "Node.js", "Express", "Drizzle ORM", "PostgreSQL", "Neon", "Firebase", "OpenAI", "PWA"],
+    "previewTech": ["React 18", "OpenAI", "PWA"],
+    "features": [
+      "Camera capture and gallery upload make food analysis practical on a phone.",
+      "AI-assisted recognition returns calories, macronutrients, vitamins, minerals, confidence, and health insights.",
+      "Saved analyses remain available in a searchable history for later review.",
+      "Date-range statistics summarize meals, calories, nutrients, and frequently analyzed foods."
+    ],
+    "gallery": [
+      { "src": "/images/yumtrack/home.png", "alt": "YumTrack mobile home screen with camera and gallery actions", "caption": "The mobile-first home screen starts a food analysis from the camera or photo gallery." },
+      { "src": "/images/yumtrack/nutrition-results.png", "alt": "YumTrack nutrition result for avocado toast with egg", "caption": "An analysis combines calorie and nutrient estimates with confidence and health insights." },
+      { "src": "/images/yumtrack/history.png", "alt": "YumTrack analysis history with a saved meal", "caption": "Saved results can be reviewed or removed from the analysis history." },
+      { "src": "/images/yumtrack/stats.png", "alt": "YumTrack nutrition statistics with date-range controls", "caption": "Nutrition statistics summarize meals and calorie patterns over a selected date range." }
+    ]
   },
   {
     "name": "Scalp Care Platform",
@@ -190,7 +234,7 @@
     ],
     "status": "Web and Android",
     "description": "A React PWA and native Android client backed by account, capture, questionnaire, analysis, history, reminder, and result-sharing workflows.",
-    "tech": ["React", "TypeScript", "Node.js", "FastAPI", "Kotlin", "Jetpack Compose"],
+    "tech": ["React 18", "TypeScript", "Vite", "PWA", "Node.js", "Express", "SQLite", "Python", "FastAPI", "OpenCV", "ONNX Runtime", "Kotlin", "Jetpack Compose", "CameraX"],
     "previewTech": ["React", "FastAPI", "Kotlin"],
     "features": [
       "A guided five-region capture map keeps scalp photos consistent across repeat sessions.",
@@ -234,8 +278,8 @@
     "description": "A business services website with membership plans, consultancy offerings, online business resources, and enquiries managed through a custom CMS.",
     "url": "https://mybizhubph.com/",
     "urlLabel": "Visit live site",
-    "tech": ["Custom CMS", "Bootstrap"],
-    "previewTech": ["Custom CMS", "Bootstrap"]
+    "tech": ["Laravel", "Bootstrap"],
+    "previewTech": ["Laravel", "Bootstrap"]
   },
   {
     "name": "AZIZ Projects Managed to Perform",
@@ -250,8 +294,8 @@
     "description": "A corporate website presenting development structuring, governance, regenerative development frameworks, projects, and contact workflows through a custom CMS.",
     "url": "https://azizmanagedtoperform.com/",
     "urlLabel": "Visit live site",
-    "tech": ["Custom CMS", "Bootstrap"],
-    "previewTech": ["Custom CMS", "Bootstrap"]
+    "tech": ["Laravel", "Bootstrap"],
+    "previewTech": ["Laravel", "Bootstrap"]
   },
   {
     "name": "Allbee Foods",
@@ -266,8 +310,8 @@
     "description": "An e-commerce catalogue for ingredients, equipment, brands, training, and recipes, with product discovery and content managed through a custom CMS.",
     "url": "https://allbeefoods.com/",
     "urlLabel": "Visit live site",
-    "tech": ["Custom CMS", "Bootstrap"],
-    "previewTech": ["Custom CMS", "Bootstrap"]
+    "tech": ["Laravel", "Bootstrap"],
+    "previewTech": ["Laravel", "Bootstrap"]
   },
   {
     "name": "Muhlach Bakery",
@@ -282,8 +326,8 @@
     "description": "A bakery storefront with product ordering, a custom CMS, PayMongo payment processing, and Lalamove delivery integration.",
     "url": "https://muhlach.com.ph/",
     "urlLabel": "Visit live site",
-    "tech": ["Custom CMS", "Bootstrap", "PayMongo", "Lalamove"],
-    "previewTech": ["Custom CMS", "PayMongo", "Lalamove"]
+    "tech": ["Laravel", "Bootstrap", "PayMongo", "Lalamove"],
+    "previewTech": ["Laravel", "PayMongo", "Lalamove"]
   },
   {
     "name": "Photopro Trading Corp.",
@@ -298,8 +342,8 @@
     "description": "A product and company website with a custom CMS, PayMongo payment processing, and Transportify delivery integration.",
     "url": "https://photoprotradingcorp.com/",
     "urlLabel": "Visit live site",
-    "tech": ["Custom CMS", "Bootstrap", "PayMongo", "Transportify"],
-    "previewTech": ["Custom CMS", "PayMongo", "Transportify"]
+    "tech": ["Laravel", "Bootstrap", "PayMongo", "Transportify"],
+    "previewTech": ["Laravel", "PayMongo", "Transportify"]
   },
   {
     "name": "Azure Property Solutions Inc.",
@@ -314,8 +358,8 @@
     "description": "A corporate platform explaining property underwriting, development structuring, regenerative value creation, and enquiry workflows through a custom CMS.",
     "url": "https://azurepropertysolutionsinc.com/",
     "urlLabel": "Visit live site",
-    "tech": ["Custom CMS", "Bootstrap"],
-    "previewTech": ["Custom CMS", "Bootstrap"]
+    "tech": ["Laravel", "Bootstrap"],
+    "previewTech": ["Laravel", "Bootstrap"]
   },
   {
     "name": "Anisabel Suites",
@@ -330,8 +374,8 @@
     "description": "A hospitality website presenting rooms, event venues, dining, local destinations, advocacies, and booking enquiries through a custom CMS.",
     "url": "https://www.anisabelsuites.com/",
     "urlLabel": "Visit live site",
-    "tech": ["Custom CMS", "Bootstrap"],
-    "previewTech": ["Custom CMS", "Bootstrap"]
+    "tech": ["Laravel", "Bootstrap"],
+    "previewTech": ["Laravel", "Bootstrap"]
   },
   {
     "name": "Hospital Operations Platform",
@@ -341,11 +385,11 @@
     "archiveAction": "modal",
     "workedWith": "R Web Solutions",
     "subtitle": "Role-based hospital workflows for care teams and pharmacy staff.",
-    "image": "/images/r-web/hospital-platform.png",
+    "image": "/images/r-web/hospital-platform/dashboard.png",
     "status": "Private client work",
     "description": "A cross-platform hospital operations interface connecting nursing, supervision, clinical pharmacy, patient records, medication workflows, and inventory tasks.",
     "detail": "The platform gives head nurses, nurses, supervisors, and clinical pharmacy staff dedicated workflows while keeping patient profiles, vital signs, medication activity, orders, and inventory connected across web and mobile clients.",
-    "tech": ["Vue 3", "Quasar", "Capacitor", "Axios"],
+    "tech": ["Vue 3", "Quasar 2", "Capacitor", "Axios", "ApexCharts", "Laravel 10", "PHP", "Sanctum", "Vite"],
     "previewTech": ["Vue 3", "Quasar", "Capacitor"],
     "features": [
       "Role-specific navigation separates nursing, supervisory, and clinical pharmacy responsibilities.",
@@ -355,9 +399,24 @@
     ],
     "gallery": [
       {
-        "src": "/images/r-web/hospital-platform.png",
-        "alt": "Exterior detail representing a private hospital operations platform",
-        "caption": "A private hospital operations project presented without client or product identifiers."
+        "src": "/images/r-web/hospital-platform/dashboard.png",
+        "alt": "Hospital operations dashboard with sample reminders and daily tasks",
+        "caption": "A role-based dashboard brings reminders, daily tasks, and patient follow-up together using sample data."
+      },
+      {
+        "src": "/images/r-web/hospital-platform/tasks.png",
+        "alt": "Hospital task view listing sample stations and assigned nurses",
+        "caption": "The task view organizes station workload and assigned care staff."
+      },
+      {
+        "src": "/images/r-web/hospital-platform/medication-monitoring.png",
+        "alt": "Hospital medication monitoring view with sample patient statuses",
+        "caption": "Medication monitoring surfaces pending, completed, and urgent patient activity."
+      },
+      {
+        "src": "/images/r-web/hospital-platform/inventory.png",
+        "alt": "Hospital pharmacy inventory table with sample stock data",
+        "caption": "Pharmacy staff can review stock, reorder thresholds, and supply details in one inventory view."
       }
     ]
   }
