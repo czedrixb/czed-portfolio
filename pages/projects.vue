@@ -71,7 +71,7 @@ import projects from '~/assets/data/projects.json';
 const { theme, toggleTheme } = useTheme();
 const pageTitle = ref(null);
 const ready = ref(false);
-const filters = ['All', 'Web Apps', 'Websites', 'Mobile'];
+const filters = ['All', 'Personal', 'Web Apps', 'Websites', 'Mobile'];
 const activeFilter = ref('All');
 const currentPage = ref(1);
 const pageSize = 6;
@@ -79,16 +79,20 @@ const modalProjects = projects.filter(project => project.archiveAction === 'moda
 const activeIndex = ref(-1);
 const origin = shallowRef(null);
 const activeProject = computed(() => modalProjects[activeIndex.value] ?? null);
-const filteredProjects = computed(() => activeFilter.value === 'All'
-  ? projects
-  : projects.filter(project => project.categories.includes(activeFilter.value)));
+const filteredProjects = computed(() => {
+  if (activeFilter.value === 'All') return projects;
+  if (activeFilter.value === 'Personal') return projects.filter(project => !project.workedWith);
+  return projects.filter(project => project.categories.includes(activeFilter.value));
+});
 const totalPages = computed(() => Math.max(1, Math.ceil(filteredProjects.value.length / pageSize)));
 const paginatedProjects = computed(() => filteredProjects.value.slice((currentPage.value - 1) * pageSize, currentPage.value * pageSize));
 const rangeStart = computed(() => filteredProjects.value.length ? (currentPage.value - 1) * pageSize + 1 : 0);
 const rangeEnd = computed(() => Math.min(currentPage.value * pageSize, filteredProjects.value.length));
 
 function countFor(filter) {
-  return filter === 'All' ? projects.length : projects.filter(project => project.categories.includes(filter)).length;
+  if (filter === 'All') return projects.length;
+  if (filter === 'Personal') return projects.filter(project => !project.workedWith).length;
+  return projects.filter(project => project.categories.includes(filter)).length;
 }
 function openProject(project, trigger) {
   origin.value = trigger;
