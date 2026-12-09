@@ -6,7 +6,7 @@
             <div><p class="eyebrow">Project / {{ String(projectIndex + 1).padStart(2, '0') }}</p><h2 id="tray-title">{{ project.name }}</h2><p class="tray-subtitle">{{ project.subtitle }}</p></div>
             <div class="tray-header-actions"><div class="tray-controls">
               <button aria-label="Previous project" @click="go(-1)">←</button><button aria-label="Next project" @click="go(1)">→</button><button aria-label="Close project details" @click="close">× Close</button>
-            </div><a :href="project.url" target="_blank" rel="noopener" class="lime-button">{{ project.urlLabel }} ↗</a></div>
+            </div><a v-if="project.url" :href="project.url" target="_blank" rel="noopener" class="lime-button">{{ project.urlLabel }} ↗</a></div>
           </header>
           <ul class="tray-tech"><li v-for="tech in project.tech" :key="tech">{{ tech }}</li></ul>
           <div class="tray-content">
