@@ -20,8 +20,15 @@
         <li v-for="category in project.secondaryCategories" :key="category">{{ category }}</li>
       </ul>
 
+      <ul class="archive-tech" :aria-label="`${project.name} technology stack`">
+        <li v-for="technology in project.tech" :key="technology">{{ technology }}</li>
+      </ul>
+
       <div class="archive-card-footer">
-        <p v-if="project.workedWith" class="worked-with">Worked with {{ project.workedWith }}</p>
+        <div v-if="project.workedWith" class="project-attribution">
+          <p class="worked-with">Worked with {{ project.workedWith }}</p>
+          <p v-if="project.contribution" class="project-contribution">{{ project.contribution }}</p>
+        </div>
         <p v-else class="worked-with">Personal project</p>
 
         <a
