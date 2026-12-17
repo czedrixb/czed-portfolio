@@ -2,8 +2,8 @@ import { createHash } from 'node:crypto';
 import { mkdirSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 
-const resumePath = '/pdf/RESUME-2025-CZEDRIX-BARCENA.pdf';
-const expectedSha256 = '103616ba17b27910f04679da885f496830794a81114921dceeaec34cb81843a3';
+const resumePath = '/pdf/RESUME-2026-CZEDRIX-BARCENA.pdf';
+const expectedSha256 = 'cfd13b5e10c77bbe107fb11c348a9bf478f74ddc7e97307be7665431c677d624';
 const reportDir = process.env.RESUME_REPORT_DIR;
 const phase = process.env.RESUME_PHASE || 'after';
 

@@ -4,7 +4,7 @@
       <section ref="tray" class="project-tray experience-tray" role="dialog" aria-modal="true" aria-labelledby="experience-tray-title" tabindex="-1">
         <header class="tray-header">
           <div><p class="eyebrow">Work experience</p><h2 id="experience-tray-title">Experience</h2><p class="tray-subtitle">Product delivery across web, mobile and AI.</p></div>
-          <div class="tray-header-actions"><div class="tray-controls"><button aria-label="Close work experience details" @click="close">Close</button></div><a href="/pdf/RESUME-2025-CZEDRIX-BARCENA.pdf" target="_blank" rel="noopener" class="lime-button">View full CV &#8599;</a></div>
+          <div class="tray-header-actions"><div class="tray-controls"><button aria-label="Close work experience details" @click="close">Close</button></div><a href="/pdf/RESUME-2026-CZEDRIX-BARCENA.pdf" target="_blank" rel="noopener" class="lime-button">View full CV &#8599;</a></div>
         </header>
         <ol class="experience-detail-list">
           <li v-for="job in experience" :key="job.company" class="experience-detail">
