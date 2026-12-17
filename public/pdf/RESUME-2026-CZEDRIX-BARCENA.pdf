@@ -1,0 +1,489 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Author (Czedrix Barcena)
+/CreationDate (D\07220260914165450\05308\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220260914165450\05308\04700\047)
+/Subject (\050unspecified\051)
+/Title (Czedrix Barcena Resume)
+/Trapped (\057False)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 10 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 8426
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.862745 .898039 .909804 RG
+.5 w
+n 39.6 22.32 m 555.6756 22.32 l S
+BT /F1 7.2 Tf 8.64 TL ET
+.321569 .376471 .427451 rg
+BT 1 0 0 1 39.6 12.96 Tm (Czedrix Barcena | Full Stack Developer) Tj T* ET
+BT 1 0 0 1 532.8588 12.96 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 45.6 782.6498 cm
+q
+.090196 .12549 .2 rg
+BT 1 0 0 1 0 2 Tm /F2 21 Tf 23 TL 150.5448 0 Td (CZEDRIX BARCENA) Tj T* -150.5448 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.6 763.6498 cm
+q
+.113725 .435294 .470588 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL 183.3336 0 Td (FULL STACK DEVELOPER) Tj T* -183.3336 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.6 747.6498 cm
+q
+.321569 .376471 .427451 rg
+BT 1 0 0 1 0 1.8 Tm /F1 8.2 Tf 10 TL 131.9201 0 Td (Davao City, Philippines | +63 949 862 2545 | czedrixb@gmail.com) Tj T* -131.9201 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.6 731.6498 cm
+q
+.113725 .435294 .470588 rg
+BT 1 0 0 1 0 1.8 Tm /F1 8.2 Tf 10 TL 89.0464 0 Td (my-portfolio-five-rho-11.vercel.app | github.com/czedrixb | linkedin.com/in/czedrix-barcena) Tj T* -89.0464 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.6 706.6498 cm
+q
+.113725 .435294 .470588 rg
+BT 1 0 0 1 0 2.2 Tm /F2 9.8 Tf 12 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 702.0498 cm
+q
+.6 w
+1 J
+.862745 .898039 .909804 RG
+n 0 0 m 504.0756 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 661.5498 cm
+q
+.090196 .12549 .2 rg
+BT 1 0 0 1 0 25.4 Tm /F1 9.1 Tf 11.5 TL (Full stack developer building production web, mobile, and AI products from database design and REST APIs through) Tj T* (responsive interfaces, automated testing, CI/CD, and deployment. Experienced with Laravel, Nuxt, Vue, React, Next.js,) Tj T* (FastAPI, and Kotlin across e-commerce, booking, internal operations, and AI-assisted applications.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 636.5498 cm
+q
+.113725 .435294 .470588 rg
+BT 1 0 0 1 0 2.2 Tm /F2 9.8 Tf 12 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 631.9498 cm
+q
+.6 w
+1 J
+.862745 .898039 .909804 RG
+n 0 0 m 504.0756 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 615.8498 cm
+q
+BT 1 0 0 1 0 1.75 Tm 10.1 TL /F2 8.35 Tf .090196 .12549 .2 rg (Frontend:) Tj /F1 8.35 Tf ( TypeScript, JavaScript, Vue, Nuxt, React, Next.js, Tailwind CSS, Quasar) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 599.7498 cm
+q
+BT 1 0 0 1 0 1.75 Tm 10.1 TL /F2 8.35 Tf .090196 .12549 .2 rg (Backend:) Tj /F1 8.35 Tf ( PHP, Laravel, Node.js, Express, Python, FastAPI, REST APIs, background workers, queues) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 583.6498 cm
+q
+BT 1 0 0 1 0 1.75 Tm 10.1 TL /F2 8.35 Tf .090196 .12549 .2 rg (Mobile and AI:) Tj /F1 8.35 Tf ( Kotlin, Jetpack Compose, Capacitor, LLM APIs, ONNX computer vision) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 567.5498 cm
+q
+BT 1 0 0 1 0 1.75 Tm 10.1 TL /F2 8.35 Tf .090196 .12549 .2 rg (Data and delivery:) Tj /F1 8.35 Tf ( PostgreSQL, MySQL, Redis, SQLite, Supabase, Docker, AWS Lightsail, nginx, Bitbucket Pipelines) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 551.4498 cm
+q
+BT 1 0 0 1 0 1.75 Tm 10.1 TL /F2 8.35 Tf .090196 .12549 .2 rg (Quality and tools:) Tj /F1 8.35 Tf ( Playwright, Vitest, PHPUnit, pytest, Postman, Git, GitHub, Bitbucket, Jira) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 526.4498 cm
+q
+.113725 .435294 .470588 rg
+BT 1 0 0 1 0 2.2 Tm /F2 9.8 Tf 12 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 521.8498 cm
+q
+.6 w
+1 J
+.862745 .898039 .909804 RG
+n 0 0 m 504.0756 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 495.3498 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 12 cm
+q
+.090196 .12549 .2 rg
+BT 1 0 0 1 0 1.9 Tm /F2 9.6 Tf 11.5 TL (Full Stack Web Developer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 363.6 13.5 cm
+q
+.321569 .376471 .427451 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL 39.3268 0 Td (Oct 2024 - Present) Tj T* -39.3268 0 Td ET
+Q
+Q
+q
+1 0 0 1 0 1.5 cm
+q
+.321569 .376471 .427451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 8.8 Tf 10.5 TL (W Soft Labs) Tj T* ET
+Q
+Q
+BT 1 0 0 1 363.6 2 Tm  T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 45.6 493.3498 cm
+Q
+q
+1 0 0 1 45.6 466.7498 cm
+q
+BT 1 0 0 1 2 11.9 Tm /F1 10 Tf 12 TL .090196 .12549 .2 rg (\177) Tj ET
+.090196 .12549 .2 rg
+BT 1 0 0 1 11 11.9 Tm /F1 8.7 Tf 10.3 TL .5 0 Td (Build and maintain production REST APIs with authentication, relational data stores, background workers, and queues using) Tj T* -0.5 0 Td (Laravel, Node/Express, and FastAPI.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 440.1498 cm
+q
+BT 1 0 0 1 2 11.9 Tm /F1 10 Tf 12 TL .090196 .12549 .2 rg (\177) Tj ET
+.090196 .12549 .2 rg
+BT 1 0 0 1 11 11.9 Tm /F1 8.7 Tf 10.3 TL .5 0 Td (Ship TypeScript front ends in Vue, Nuxt, React, and Next.js, including server-side rendering, English and Korean localization,) Tj T* -0.5 0 Td (and offline-capable PWA support.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 423.8498 cm
+q
+BT 1 0 0 1 2 1.6 Tm /F1 10 Tf 12 TL .090196 .12549 .2 rg (\177) Tj ET
+.090196 .12549 .2 rg
+BT 1 0 0 1 11 1.6 Tm /F1 8.7 Tf 10.3 TL .5 0 Td (Develop and release a native Android application with Kotlin and Jetpack Compose.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.6 407.5498 cm
+q
+BT 1 0 0 1 2 1.6 Tm /F1 10 Tf 12 TL .090196 .12549 .2 rg (\177) Tj ET
+.090196 .12549 .2 rg
+BT 1 0 0 1 11 1.6 Tm /F1 8.7 Tf 10.3 TL .5 0 Td (Integrate LLM APIs, on-device ONNX computer-vision models, and real-time updates with Pusher and Server-Sent Events.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.6 380.9498 cm
+q
+BT 1 0 0 1 2 11.9 Tm /F1 10 Tf 12 TL .090196 .12549 .2 rg (\177) Tj ET
+.090196 .12549 .2 rg
+BT 1 0 0 1 11 11.9 Tm /F1 8.7 Tf 10.3 TL .5 0 Td (Own delivery through Playwright, Vitest, PHPUnit, and pytest test suites, Bitbucket Pipelines, Docker, and AWS Lightsail) Tj T* -0.5 0 Td (deployments behind nginx.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 376.8498 cm
+Q
+q
+1 0 0 1 45.6 353.3498 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 12 cm
+q
+.090196 .12549 .2 rg
+BT 1 0 0 1 0 1.9 Tm /F2 9.6 Tf 11.5 TL (Assistant Web Developer Supervisor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 363.6 13.5 cm
+q
+.321569 .376471 .427451 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL 31.5778 0 Td (Dec 2022 - Aug 2024) Tj T* -31.5778 0 Td ET
+Q
+Q
+q
+1 0 0 1 0 1.5 cm
+q
+.321569 .376471 .427451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 8.8 Tf 10.5 TL (R Web Solutions Corp.) Tj T* ET
+Q
+Q
+BT 1 0 0 1 363.6 2 Tm  T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 45.6 351.3498 cm
+Q
+q
+1 0 0 1 45.6 324.7498 cm
+q
+BT 1 0 0 1 2 11.9 Tm /F1 10 Tf 12 TL .090196 .12549 .2 rg (\177) Tj ET
+.090196 .12549 .2 rg
+BT 1 0 0 1 11 11.9 Tm /F1 8.7 Tf 10.3 TL .5 0 Td (Built and maintained custom Laravel content management systems for brochure, e-commerce, catalogue, and booking) Tj T* -0.5 0 Td (websites.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 298.1498 cm
+q
+BT 1 0 0 1 2 11.9 Tm /F1 10 Tf 12 TL .090196 .12549 .2 rg (\177) Tj ET
+.090196 .12549 .2 rg
+BT 1 0 0 1 11 11.9 Tm /F1 8.7 Tf 10.3 TL .5 0 Td (Developed responsive interfaces with HTML, CSS, JavaScript, Tailwind, Vue, and Quasar, and converted web applications to) Tj T* -0.5 0 Td (mobile apps with Capacitor.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 271.5498 cm
+q
+BT 1 0 0 1 2 11.9 Tm /F1 10 Tf 12 TL .090196 .12549 .2 rg (\177) Tj ET
+.090196 .12549 .2 rg
+BT 1 0 0 1 11 11.9 Tm /F1 8.7 Tf 10.3 TL .5 0 Td (Designed Laravel REST APIs and integrated Stripe, PayMongo, Maya, Lalamove, and Transportify for payments and delivery) Tj T* -0.5 0 Td (workflows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 255.2498 cm
+q
+BT 1 0 0 1 2 1.6 Tm /F1 10 Tf 12 TL .090196 .12549 .2 rg (\177) Tj ET
+.090196 .12549 .2 rg
+BT 1 0 0 1 11 1.6 Tm /F1 8.7 Tf 10.3 TL .5 0 Td (Collaborated with clients and the development team on requirements, releases, maintenance, and production support.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.6 251.1498 cm
+Q
+q
+1 0 0 1 45.6 227.6498 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 12 cm
+q
+.090196 .12549 .2 rg
+BT 1 0 0 1 0 1.9 Tm /F2 9.6 Tf 11.5 TL (Web Developer Intern) Tj T* ET
+Q
+Q
+q
+1 0 0 1 363.6 13.5 cm
+q
+.321569 .376471 .427451 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL 33.8574 0 Td (Feb 2022 - Apr 2022) Tj T* -33.8574 0 Td ET
+Q
+Q
+q
+1 0 0 1 0 1.5 cm
+q
+.321569 .376471 .427451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 8.8 Tf 10.5 TL (Provincial Government of Davao de Oro) Tj T* ET
+Q
+Q
+BT 1 0 0 1 363.6 2 Tm  T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 45.6 225.6498 cm
+Q
+q
+1 0 0 1 45.6 209.3498 cm
+q
+BT 1 0 0 1 2 1.6 Tm /F1 10 Tf 12 TL .090196 .12549 .2 rg (\177) Tj ET
+.090196 .12549 .2 rg
+BT 1 0 0 1 11 1.6 Tm /F1 8.7 Tf 10.3 TL .5 0 Td (Built a vehicle transport application module with Laravel, MySQL, Bootstrap, and Git as part of a shared modular codebase.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.6 205.2498 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+446.5 507.3898 75.5 11.5 re
+f*
+0.321569 0.376471 0.427451 rg
+BT
+/F2-0 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 418.441 509.1024 Tm
+(Oct 2024 \055 December 2026) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 12 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2046
+>>
+stream
+Gau0D?$"aY&:F5U\@9$i#pq*!+758%4,I,gFsFDCL.Fj%6NSe=>#lt7^'dc#Prb5r`gt?;,6SL'[sNI`@uBb/%^1.HoP.!2Y@EG'Ra*?W=\@.Y\sf5gFi&n3A<:EAL8/2,)\F#XplNpZ2^^/OeVU$WM"N2g=>-A*Z7KMa6+6`QOsVQGfE2n@%p=B$*"1c-O-%%@597\\;L_S<B&WL&)i,YbS?Pk_VA5Y.HkM-qp[j?4>UW@>l#fqa(ru6/F=HWGWG>qVVs0g1rP>,3(Fn_sCmYZeHf8l<6;Xtsr)_sl?(W;W)N8um4;sqh^)V.J)^Hh%g<5XVMYBEt,CYJ0U;U\K+n:4TC`'1@pp<gE=4^Lie#Q-QrG_?a5#&aNqsipg&W7]*n"\ksrHsD9't/aO-tSNR+polK/bU=?Mu<hWQjl1U3;/`o,^MW\(6,%*V.4M.V)UA!ilF\>k;`jJ4C'*krCkhuE,a=#h]"kp%c'`'H&&8%Q7Jql%_Z(BI_@pC'>+esC@W*1s%"I@lRa&1o[h7f*>&\$S\Al3-bD1P<PBaEZk7ASPp<F=I-'r[j]Yem$CY`tS?0dN,MefIE'Pu`UK:lFfB/0$5uQO4*nm\_Lt]pTWWcF)>cJ?.>)*:BQ:<fk-07d^J(0JDCpQ<2/VOcX$R@;U[T[,-&D?"^bB#&=iaoZ41kFN6#,M>g98sZ#%k)6Jh%1JDd1MYN(Ahp'<mi-g!?=kk#t3+I.4gaiOq)8?CMJdDNj4]4=Es`tfr+$QV"Io\O#a];he;>h\9I:8A2mlH@Zh[53sa&$><u],g:DtM8&a"K_e%.*<t_jePN(jsBYf-S5fP=]$0Mt"%9g_,#\E4oah80D?5fRie5Zf];SCRT6UuC[MF8U.T*>2XJkE^aFN'qRT'*\9N^06;Oad%j6e,-l@7\_dk)^#11q,jQ,6U"UbYDnM!#?8GF'8:*_HJFBPm`:2?Lj2ZPH)GXLl9[5=h9f'9>h3E4.J*^)D04H"7t;]"?9Ihh6kHgFAiQi544)9GU"^14!_=(j*4R-Y@Ir4heCtfZOdTl4qu-WTaEGX+W!dA9Bj'1h*sdm(;@I5(@dG$@&pjQ:5"!r&C8#=X!:7)&,SH2+$],\lereIHuA]dD#P@o2tr?\@$)Iu1c:nF/+s^:c[VH,aXQV^hTL2?Sq4-6>T.]nWKDq=IBLak"?3XCRc$$"24'^h7^);uj"29$i0<Q@%HOnV,p!n#o6'0^&FG#7XDN6:Q:8&DLsR18`WGO&-JMg^DmgLm[n>;E7:`hW*1]$=jC86i\+DV4I1M*PAF=UnLmIYTd45B15??cW=5q72PPt?-K5@EPML>4AK_$lq09,o%WUpOD;o0RcB9eG\/:K>4N"q(G=U+a1Z^(IUN,SKkl]tj:Munj%C(8W"[`(Ddh'DC''%^1HnAaC3X`1Xu0.f6AQ:sC>2VMm'Qs6&1&.n.n3)*[t-\>0Z02mn6l?MjDV/*P)b\sCf7@;%YdFEXTfuV=.)&A)+nBj.:GSg*6Xn<i%[("%bO%:Z<V7U2$IL,+n?gcp!Fnse2q/h#UrWo<K\j-4$oYR#mK4iH[9rI@N8D>u!Y;#uqd16n.P"VKh!SV4g0X%LL/t.ZFWAMW4qFJ?6R&/-HoX*D';ptQ(G8;=m7P_+rSi<L4gk>sVg4MacniO#=_Ctg\8JD]7MmjrlJi1iFBBk8V?4*jLZZIe4r[4p7W-TX;(a?Nt=J?R/HjnF('21pB*(!Hk*QSZVs1?R%HiM(0%Kh>bL[h2Cr9es3P.fB_@Me!T"*umGqO+c'qii-fe;p57Y_NegiQ(=iXgG>EdQ;[kh)#V5Ws\;bj!fEo2[/R7#c:r.-*?>'k/6iac1UjdY/g!\3V!P:70ENrL6KV+)gm&@-bb1tYN0XaLPK2b:X.j&f_f!@;Z@T^C"WdX:MK&uD1=Z0X4H*Q]*t%&44,oYh8P&#.:@TY%(sKck[F7H?3]j;l/">)"(2q,:,?Ci0V@Iohc+2X^^^$lqb?"OV8CR,YrVl'[9Bgj/<_Q6P\Q,_4)=liF7p-WFRh@`8++4~>
+endstream
+endobj
+12 0 obj
+<<
+/F1 6 0 R
+/F2 8 0 R
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000347 00000 n 
+0000000413 00000 n 
+0000000462 00000 n 
+0000000717 00000 n 
+0000009195 00000 n 
+0000009302 00000 n 
+0000009409 00000 n 
+0000009521 00000 n 
+0000009633 00000 n 
+0000009835 00000 n 
+0000011974 00000 n 
+trailer
+<<
+/Size 13
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+12016
+%%EOF
