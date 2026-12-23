@@ -2,8 +2,8 @@ import { createHash } from 'node:crypto';
 import { mkdirSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 
-const resumePath = '/pdf/RESUME-2025-CZEDRIX-BARCENA.pdf';
-const expectedSha256 = '103616ba17b27910f04679da885f496830794a81114921dceeaec34cb81843a3';
+const resumePath = '/pdf/RESUME-2026-CZEDRIX-BARCENA.pdf';
+const expectedSha256 = '3cade972295946647220bc809fe7d512248b35e7a81910e620ce3225e965a6e1';
 const reportDir = process.env.RESUME_REPORT_DIR;
 const phase = process.env.RESUME_PHASE || 'after';
 
@@ -18,6 +18,11 @@ test('portfolio CV links serve the updated resume PDF', async ({ page, request }
     await expect(link).toHaveAttribute('target', '_blank');
   }
 
+  await page.getByRole('button', { name: 'Open work experience details' }).click();
+  const trayCvLink = page.getByRole('dialog').getByRole('link', { name: /View full CV/ });
+  await expect(trayCvLink).toHaveAttribute('href', resumePath);
+  await expect(trayCvLink).toHaveAttribute('target', '_blank');
+
   const response = await request.get(resumePath);
   expect(response.status()).toBe(200);
   expect(response.headers()['content-type']).toContain('application/pdf');
@@ -30,7 +35,7 @@ test('portfolio CV links serve the updated resume PDF', async ({ page, request }
 
   if (reportDir) {
     mkdirSync(reportDir, { recursive: true });
-    await page.locator('.experience-panel').screenshot({
+    await page.locator('.experience-tray .tray-header').screenshot({
       path: `${reportDir}/resume-link-${phase}.png`,
     });
   }

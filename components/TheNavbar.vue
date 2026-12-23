@@ -27,7 +27,7 @@
         <a
           rel="noopener"
           target="_blank"
-          href="/pdf/RESUME-2025-CZEDRIX-BARCENA.pdf"
+          href="/pdf/RESUME-2026-CZEDRIX-BARCENA.pdf"
           class="rounded-full px-3 py-1.5 text-sm transition-colors hover:text-black/60"
         >
           Resume

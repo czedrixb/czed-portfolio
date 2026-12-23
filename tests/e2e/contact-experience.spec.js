@@ -31,7 +31,7 @@ test('contact panel exposes LinkedIn and the experience card opens its tray exce
   await expect(linkedIn).toHaveAttribute('rel', 'noopener');
 
   const cv = experiencePanel.getByRole('link', { name: 'View full CV ↗', exact: true });
-  await expect(cv).toHaveAttribute('href', '/pdf/RESUME-2025-CZEDRIX-BARCENA.pdf');
+  await expect(cv).toHaveAttribute('href', '/pdf/RESUME-2026-CZEDRIX-BARCENA.pdf');
 
   const headingBox = await experiencePanel.getByRole('heading', { name: 'Work experience', exact: true }).boundingBox();
   await page.mouse.click(headingBox.x + headingBox.width / 2, headingBox.y + headingBox.height / 2);

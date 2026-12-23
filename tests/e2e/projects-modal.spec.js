@@ -28,7 +28,7 @@ test.describe('server-rendered fallback',()=>{
  test('homepage content and previews stay visible without JavaScript',async({page})=>{
   await page.goto('/');await expect(page.getByRole('heading',{name:'Czedrix Barcena'})).toBeVisible();
   await expect(page.locator('.project-0 img')).toHaveCSS('opacity','1');
-  await expect(page.getByRole('link',{name:'View my CV ↗',exact:true})).toHaveAttribute('href','/pdf/RESUME-2025-CZEDRIX-BARCENA.pdf');
+  await expect(page.getByRole('link',{name:'View my CV ↗',exact:true})).toHaveAttribute('href','/pdf/RESUME-2026-CZEDRIX-BARCENA.pdf');
  });
 });
 const open = (page,name) => page.getByRole('button',{name:'Open '+name+' project details'});

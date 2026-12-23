@@ -23,7 +23,7 @@
             <img src="/images/developer-desk.png" width="1536" height="1024" alt="Isometric illustration of a developer coding at a triple-monitor desk setup" />
           </div>
         </div>
-        <a class="cv-link" href="/pdf/RESUME-2025-CZEDRIX-BARCENA.pdf" target="_blank" rel="noopener">View my CV ↗</a>
+        <a class="cv-link" href="/pdf/RESUME-2026-CZEDRIX-BARCENA.pdf" target="_blank" rel="noopener">View my CV ↗</a>
         <p class="intro-motto">Ideas / Code / Impact</p>
       </article>
       <ProjectCard v-for="(project, index) in featuredProjects" :key="project.name" :project="project" :index="index" @open="openProject(index, $event)" />
@@ -35,7 +35,7 @@
             <div><h3>{{ job.company }}</h3><p>{{ job.role }}</p><p>{{ shortPeriod(job.period) }}</p><p class="experience-tagline">{{ job.tagline }}</p></div>
           </li>
         </ol>
-        <a class="cv-link" href="/pdf/RESUME-2025-CZEDRIX-BARCENA.pdf" target="_blank" rel="noopener">View full CV ↗</a>
+        <a class="cv-link" href="/pdf/RESUME-2026-CZEDRIX-BARCENA.pdf" target="_blank" rel="noopener">View full CV ↗</a>
         <button class="experience-open" :disabled="!experienceReady" aria-label="Open work experience details" @click="openExperience($event.currentTarget)"><span class="experience-open-label">View experience</span><span class="round-arrow" aria-hidden="true">&#8599;</span></button>
       </article>
       <article class="bento-panel technologies-panel reveal-panel" style="--delay:270ms">

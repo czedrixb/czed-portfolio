@@ -44,7 +44,7 @@
             <a
               rel="noopener"
               target="_blank"
-              href="/pdf/RESUME-2025-CZEDRIX-BARCENA.pdf"
+              href="/pdf/RESUME-2026-CZEDRIX-BARCENA.pdf"
               class="btn text-md rounded-full border-0 bg-secondary px-8 shadow-sm transition-shadow hover:bg-[#ddbe08] hover:shadow-lg hover:shadow-yellow-200"
             >
               View my CV
